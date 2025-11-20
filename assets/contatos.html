@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Ana Luiza Bellini - Desenvolvedora e Designer">
+    <meta name="keywords" content="portfólio, Ana Luiza Bellini, desenvolvedora, design, web">
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ana Luiza de Morais Bellini">
+    <title>Contato – Ana Luiza</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light">
+
+    <header>
+        <h1>Entre em Contato</h1>
+        <a href="../index.html" class="voltar" style="font-weight:600; text-decoration:none;">← Voltar</a>
+    </header>
+
+    <section class="contato">
+
+        <h2>Como deseja enviar a mensagem?</h2>
+
+        <div class="opcoes-contato">
+            <button onclick="contatoSite()"> Pelo Site</button>
+            <button onclick="contatoGmail()"> Gmail</button>
+            <button onclick="contatoWhats()"> WhatsApp</button>
+        </div>
+
+        <form id="formSite" class="formulario">
+            <input type="text" id="nome" placeholder="Seu nome" required>
+            <input type="email" id="email" placeholder="Seu email" required>
+
+            <textarea id="mensagem" placeholder="Digite sua mensagem" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+
+    </section>
+
+    <footer>
+        © 2025 – Ana Luiza de Morais Bellini
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
